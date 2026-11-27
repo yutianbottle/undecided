@@ -271,7 +271,7 @@ The cost is just as clear: change computer, change browser, clear the cache, and
 
 ## About the author
 
-**Longway Li** — independent developer. Tools, and some research.
+**Longway Li** — a person working hard to co-evolve with AI.
 
 Homepage: <https://longway-li.pages.dev>
 

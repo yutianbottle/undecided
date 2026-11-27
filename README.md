@@ -265,7 +265,7 @@ npm run preview    # 本地预览
 
 ## 关于作者
 
-**龙威（Longway Li）**：独立开发者，做工具，也做研究。
+**龙威（Longway Li）**：一个努力和AI协同进化的人。
 
 个人主页：<https://longway-li.pages.dev>
 
